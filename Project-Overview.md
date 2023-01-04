@@ -103,7 +103,7 @@ CRUD Operations
 
 Custom Operations
 
-[[What is query parameters?]]
+
 
 | Endpoint                            | Description                          | Request      | Response |
 | ----------------------------------- | ------------------------------------ | ------------ | -------- |
@@ -115,7 +115,7 @@ Custom Operations
 - string Name
 - string Description
 - int ReleasedAt
-- Actor[] Actors // [[What is eager loading / lazy loading?]]
+- Actor[] Actors 
 - Genre[] Genres
 
 #### MovieUpdateCommand
