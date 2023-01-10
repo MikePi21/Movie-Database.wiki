@@ -126,3 +126,35 @@ Custom Operations
 - int ReleasedAt
 - Guid[] ActorIds
 - Guid[] GenreIds
+
+### Genre
+
+CRUD Operation
+
+| Endpoint           | Description         | Request            | Response |
+| ------------------ | ------------------- | ------------------ | -------- |
+| GET /genres        | Returns all genres  |                    | Genre[]  |
+| GET /genre/:id     | Returns genre by id |                    | Genre    |
+| POST /genres       | Creates new genre   | GenreCreateCommand | Genre    |
+| PUT /genres        | Update new genre    | GenreUpdateCommand | Genre    |
+| DELETE /genres/:id | Removes genre by id |                    | void     |
+
+### User
+
+CRUD Operation
+
+| Endpoint   | Description       | Request | Response |
+| ---------- | ----------------- | ------- | -------- |
+| GET /users | Returns all users |         | User[]          |
+
+### Actor
+
+CRUD Operation
+
+# Expected Result
+
+Working database with Open API. All endpoints are working, you can fully manage the movie database/content.
+
+- Add seed data to database.
+	- [[What is seeder?]]
+	- [[How to seed data in database using Entity Framework?]]
